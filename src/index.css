@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", "Tajawal", sans-serif;
+  --font-sans: "Tajawal", "Cairo", sans-serif;
+  --color-brand-primary: #1E3A8A;
+  --color-brand-navy: #102554;
+  --color-brand-amber: #F59E0B;
+  --color-brand-emerald: #10B981;
+  --color-surface-canvas: #F7F9FC;
+  --color-surface-white: #FFFFFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Tajawal", sans-serif;
+    background-color: #F7F9FC;
+    color: #102554;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Cairo", "Tajawal", sans-serif;
+    text-wrap: balance;
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid #F59E0B;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
